@@ -1,0 +1,28 @@
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.env*
+.env.local
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+playwright-report/
+test-results/
+.cache/
+# tsc -b artifacts (compiled config duplicates)
+*.tsbuildinfo
+playwright.config.js
+playwright.config.d.ts
+tailwind.config.js
+tailwind.config.d.ts
+vite.config.js
+vite.config.d.ts
+vitest.config.js
+vitest.config.d.ts
+# Local Claude data (per-machine skills/cache)
+.claude/
